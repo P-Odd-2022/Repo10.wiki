@@ -11,7 +11,7 @@
 |3|device should be portable or fixed?|portable|objective|
 |4|what should be the weight of the device?|nearly 500 gms|constraint|
 |5|what should be the cost of device?|less than 5000|constraint|
-|6|what should be the size of device?|15**15*4 cm|constraint|
+|6|what should be the size of device?|15 *15 *4 cm|constraint|
 |7|what other features are expected?|the device should be able to detect the voice, set an alar> m, turn on/off lights, close/open doors|function|
 
 
