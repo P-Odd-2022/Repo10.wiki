@@ -1,7 +1,7 @@
 # Need Statement
-##  A start is looking for developing the smart interactive system for the purposes including entertainment and home automation system
+##  A start is looking for developing the smart interactive system for the purposes including entertainment and home automation system.
 
-
+   # HOME AUTOMATION
 ## Introduction:
 Home automation refers to handling and controlling home 
 appliances by using micro-controller or computer 
@@ -12,12 +12,6 @@ If user is far away from home, he can access and change
 status of appliances i.e. switches it on/off. User can use 
 local PC. This paper will describe approach of controlling 
 home appliances by using web server.
-
-
-* Information source: google
-* DIY:instructables.com
-https://www.instructables.com/How-to-Make-a-Simple-Home-Automation-System/
-
 
 ### Materials required
 | | | | |
@@ -33,3 +27,11 @@ https://www.instructables.com/How-to-Make-a-Simple-Home-Automation-System/
 |9|PCB|![](https://predictabledesigns.com/wp-content/uploads/2019/08/a-circuit-board-description-automatically-generat.jpeg)| It is used to mechanically support and electrically connect electronic components using conductive pathways
 |10|Copper PCB|![](https://5.imimg.com/data5/OH/OO/MY-28295091/copper-clad-pcb-500x500.jpg)| It has superior electrical and thermal conductivity. As the electrical current moves along with the PCB, the copper keeps the heat from damaging and stressing the rest of the PCB.
 |11|Encloser|![](http://mapelmoulds.com/wp-content/uploads/2019/07/encloser-Compression-mould-Electrical-electronics.png)|Enclosures protect electrical equipment in diverse building, industrial, and utility applications.
+
+## INFORMATION SOURCE
+
+* www.google.com
+* DIY:instructables.com
+https://www.instructables.com/How-to-Make-a-Simple-Home-Automation-System/
+* www.youtube.com
+
