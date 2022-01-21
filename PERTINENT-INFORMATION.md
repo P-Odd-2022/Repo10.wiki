@@ -1,7 +1,7 @@
 # Need Statement
 ##  A start is looking for developing the smart interactive system for the purposes including entertainment and home automation system.
 
-## Different types of automations.
+## Different types of Automations.
 
 **_1.Building Automation_**
 
@@ -31,11 +31,8 @@
 
 **Eg: Automated Lights,Fans, Air-conditioners.**
 
-
-
-
-
-
+![images (13)](https://user-images.githubusercontent.com/97144915/150549244-fc013835-ad18-473b-ad0c-db707c13d945.jpeg)
+ 
  
 ## Introduction:
 Home automation refers to handling and controlling home 
