@@ -13,14 +13,14 @@ Eg: Lifts, Smoke detectors.
 
 Eg: Rocket Launching.
 
-![images (9)](https://user-images.githubusercontent.com/97144915/150545904-5dc092cd-c068-405c-a3c6-93471f23b235.jpeg)
+
 
 3. Light Automation.
 
 Eg: Solar street lighting.
 
 
-
+![solar-power-lighting](https://user-images.githubusercontent.com/97144915/150546381-769f9f6b-214f-49d5-a56f-af3300ebb7ef.jpg)
 
 
    # HOME AUTOMATION
