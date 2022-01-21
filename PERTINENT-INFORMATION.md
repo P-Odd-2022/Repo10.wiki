@@ -7,7 +7,8 @@
 
 **Eg: Lifts, Smoke detectors.**
 
-![Screenshot_2022-01-21-20-02-21-80_92460851df6f172a4592fca41cc2d2e6](https://user-images.githubusercontent.com/97144915/150545332-c25678a3-c6ba-485a-b32c-04236a9eace0.jpg)
+![Screenshot_2022-01-21-20-02-21-80_92460851df6f172a4592fca41cc2d2e6__01](https://user-images.githubusercontent.com/97144915/150549820-1116fc49-63e0-44ba-8044-17d87cd32f91.jpg)
+
 
 **_2. Scientific Automation_**
 
@@ -35,7 +36,7 @@
  
  
 ## Introduction:
-Home automation refers to handling and controlling home 
+**_Home automation_** refers to handling and controlling home 
 appliances by using micro-controller or computer 
 technology. Automation is popular now days because it 
 provides ease, security and efficiency. In this, a sensor 
