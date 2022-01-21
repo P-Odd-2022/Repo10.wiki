@@ -4,7 +4,17 @@
 ## Different types of automations.
 
 1.Building Automation
+
 Eg: Lifts, Smoke detectors.
+
+![Screenshot_2022-01-21-20-02-21-80_92460851df6f172a4592fca41cc2d2e6](https://user-images.githubusercontent.com/97144915/150545332-c25678a3-c6ba-485a-b32c-04236a9eace0.jpg)
+
+2. Scientific Automation
+
+Eg: Rocket Launching.
+
+
+
 
 
 
