@@ -1,6 +1,14 @@
 # Need Statement
 ##  A start is looking for developing the smart interactive system for the purposes including entertainment and home automation system.
 
+## Different types of automations.
+
+1.Building Automation
+Eg: Lifts, Smoke detectors.
+
+
+
+
    # HOME AUTOMATION
 ## Introduction:
 Home automation refers to handling and controlling home 
