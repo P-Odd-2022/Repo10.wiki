@@ -19,16 +19,24 @@
 
 **Eg: Solar street lighting.**
 
-
 ![solar-power-lighting](https://user-images.githubusercontent.com/97144915/150546381-769f9f6b-214f-49d5-a56f-af3300ebb7ef.jpg)
 
 **_4. Industrial Automation_**
 
 **Eg: Steel factory, Automated bottel filling stations.**
 
+![png_20220121_200005_0000](https://user-images.githubusercontent.com/97144915/150548296-079b66d5-72de-46f5-acf7-f81ae8f37e4b.png)
+
+**_5. Home Automation_**
+
+**Eg: Automated Lights,Fans, Air-conditioners.**
 
 
-   # HOME AUTOMATION
+
+
+
+
+ 
 ## Introduction:
 Home automation refers to handling and controlling home 
 appliances by using micro-controller or computer 
