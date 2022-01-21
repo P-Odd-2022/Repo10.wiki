@@ -3,24 +3,29 @@
 
 ## Different types of automations.
 
-1.Building Automation
+**_1.Building Automation_**
 
-Eg: Lifts, Smoke detectors.
+**Eg: Lifts, Smoke detectors.**
 
 ![Screenshot_2022-01-21-20-02-21-80_92460851df6f172a4592fca41cc2d2e6](https://user-images.githubusercontent.com/97144915/150545332-c25678a3-c6ba-485a-b32c-04236a9eace0.jpg)
 
-2. Scientific Automation
+**_2. Scientific Automation_**
 
-Eg: Rocket Launching.
+**Eg: Rocket Launching.**
 
+![images (9)](https://user-images.githubusercontent.com/97144915/150547241-2df53bd9-1121-45fb-9509-6564419fb140.jpeg)
 
+**_3. Light Automation_**
 
-3. Light Automation.
-
-Eg: Solar street lighting.
+**Eg: Solar street lighting.**
 
 
 ![solar-power-lighting](https://user-images.githubusercontent.com/97144915/150546381-769f9f6b-214f-49d5-a56f-af3300ebb7ef.jpg)
+
+**_4. Industrial Automation_**
+
+**Eg: Steel factory, Automated bottel filling stations.**
+
 
 
    # HOME AUTOMATION
