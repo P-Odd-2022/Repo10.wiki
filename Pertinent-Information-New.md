@@ -37,6 +37,7 @@ Infrared sensors are used to count and monitor the number of people who enter an
 
 4. **Temperature Sensor:** 
                      
+![Temp senser](https://user-images.githubusercontent.com/97141604/150688404-fda47e8e-a425-4db2-9cbc-99aa9928c34d.jpg)
 
 The temperature sensor (MLX90614) acts as an infrared non-contact temperature reader that reads the temperature without contacting them. Above Photo shows MLX90614 temperature sensor. Both the Signal ASSP and the IR Sentiment Detector Chip are in the same TO-39(is a type of 'metal can' (also known as 'metal header') package for semiconductor devices.). The thermometer's noise reducer amplifier, with a 17-bit ADC, and powerful DSP efficient unit is used which helps in achieving more correctness. The sensor does have a digital System Management Bus (SMBus) output, with PWN which has been factory calibrated and prepared. A 10-bit PWN is programmed to continuously broadcast the recorded temperature of approximately -19 to 130°C with an outcome resolved up to 0.15°C.
 
