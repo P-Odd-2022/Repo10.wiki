@@ -3,7 +3,7 @@
 ## Project Name
 _**Enabled smart doors for monitoring body temperature and face mask detection**_
 
-Image Pending
+![](![IOT 1](https://user-images.githubusercontent.com/97141604/150688187-b3055586-927a-454e-92b7-d7d1759f6063.jpg))
 ## Requirements
 ### Software Requirements
 1. **TensorFlow :** 
@@ -18,7 +18,7 @@ Image Pending
 ### Hardware Requirements 
 
 1. **Raspberry Pi:** 
-                Image Pending..
+                 
 The Raspberry Pi is a low-cost tiny computer that connects to a computer monitor or television and operates with a regular keyboard and mouse as shown in Fig 1 [8]. It is a handy little gadget that focuses on teaching people of all ages about scripting languages like Scratch and Python. It can perform all the functions of a desktop computer, such as internet surfing and viewing greater-definition clip, worksheets, and playing games. It has been used in several digital devices, including tweeting birdhouses, music machines, and detectors, as well as weather stations and infrared cameras since it is capable of interacting with the outside environment.
 
 2. **Raspberry Pi Camera:** 
