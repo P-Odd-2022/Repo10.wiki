@@ -1,43 +1,49 @@
-## Need statement:
-### A start is looking for developing the smart interactive system for the purposes including entertainment and home automation system.
 
 
 ## Question and Answer
 
 |S.no|Questions|Answers|Objective/Constraint/Functions|
 |----|---------|-------|------------------------------|
-|1|should the device be automatic or manual?|device should be semiautomatic|objective|
-|2|what type of entertainment do u want?|music playback|objective|
-|3|device should be portable or fixed?|portable|objective|
-|4|what should be the weight of the device?|nearly 500 gms|constraint|
-|5|what should be the cost of device?|less than 5000|constraint|
-|6|what should be the size of device?|15 *15 *4 cm|constraint|
-|7|what other features are expected?|the device should be able to detect the voice, set an alar> m, turn on/off lights, close/open doors|function|
+|1|Should the machine be automatic or manual?|machine should be automatic|Objective|
+|2|What features do u expect in the machine?|it should be able to detect the face mask and temperature scanning|Function|
+|3|If the person covers his face with hand will the machine allow that person to enter?|No, person with face mask only allowed to enter|Objective|
+|4|what should be the body temperature of a person?|98-102 degree fahrenheit|Constraint|
+|5|Machine should be portable or fixed?|portable|objective|
+|6|what should be the height of the Machine?|5.4 ft including stand |Constraint|
+|7|how much time should the model take to detect face mask and temperature scanning?|7 to 10 seconds for both face mask detection and temperature scanning |constraint|
+|8|what should be the cost of machine?|less than 5000|Constraint|
+|6|what is the sequence the machine should follow?|face mask detection, temperature scanning, hand sanitizaton|Function|
+|7|whether the sanization process is automatic or manual?|automatic|objectve|
+|8|how much amount of sanitizer should fall at one time?|2.5 to 3 ml|Constraint|
 
 
 # Objectives:
 |S.no|Objectives|
 |----|----------|
-|1|device should be semiautomatic|
-|2|portable|
-|3|music playback|
+|1|Machine should be automatic|
+|2|without face mask the machine won't allow to enter|
+|3|machine should be portable|
+|4|sanitization|
+
 
 # Constraints:
 |S.no|Constraints|
 |----|-----------|
-|1|the weight of the device should be nearly 500 gms|
-|2|cost of the device should be less than 5000|
-|3|the size of the device should be 15 *15 *4 cm|
+|1|Temperature: 98 to 102 degree fahrenheit|
+|2|cost of the machine should be less than 5000|
+|3|The height of the machine including stand 5.4 ft|
+|4|time to detect face mask and temperature scanning 7 to 10 secs|
+|5|2.5 to 3 ml of sanitizer should fall in one time|
 
 # Functions:
 |s.no|Functions|
 |----|---------|
-|1|detect the voice|
-|2|set an alarm|
-|3|turn on/off lights|
-|4|open/close doors|
+|1|face mask detction|
+|2|temperature scanning|
+|3|allow entry fase mask detected and temperature is upto a range|
+|4|sanitizing hand|
 
 
 # Problem Definition:
-Design a semi-automatic home automation device which should be portable and entertains with music playback. nearly 500 gms device with the dimensions 15 *15 *4 cm whose cost do not exceed 5000 rupees. which should be able to detect the voice,turn off/on lights, close/open doors, set an alarm.
+Design a automatic IOT facemask and body temperature scanning entry barrier, which should be portable with height 5.4 ft including the stand. the machine should be able to detect face mask and temperature scanning. person with face mask are only allowed to enter and the temperature range should be between 98 to 102 degree fahrenheit. the cost of machine do not exceed 5000. the machine also sanitizes the hand( which is automatic of person) whose face mask detected and temperature is in between the range. 2.5 to 3 ml of sanitizer should fall in one time.
 
