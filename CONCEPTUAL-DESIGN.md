@@ -10,6 +10,6 @@
 2. Temperature Measurement & Contactless Sanitization System
 
 
-
+![](![flow chart temp](https://user-images.githubusercontent.com/97141604/150692416-7a9c82c5-7dce-4275-a5bb-317832cda2ed.PNG))
 
 
