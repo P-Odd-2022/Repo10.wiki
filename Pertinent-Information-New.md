@@ -30,11 +30,14 @@ The Raspberry Pi is a low-cost tiny computer that connects to a computer monitor
 An 8-megapixel sensor Pi Camera of Raspberry is used in this project. This camera module consists of 1080p30, 720p60, and 640 × 480p90 video support and support resolution of 3270 × 2444 pixels resolution. Fig 2 shows a Raspberry Pi camera module. It has a fixed lens and a Sony IMX219 image sensor that was specifically made for the R Pi as an add-on board. The Pi module is linked to the RPi through one of the board's little ports on the top part, and it also makes use of the specialized CSI gui, which is specifically made for camera connectivity.
 
 3. **IR Sensor:** 
-            Image Pending
+            
+![](![IR Senser](https://user-images.githubusercontent.com/97141604/150688388-b5582d6b-6682-479a-aaf1-045d2999aafe.jpg))
+
 Infrared sensors are used to count and monitor the number of people who enter and leave the room. The IR sensor's operating voltage is 5VDC, and the I/O pins are 5V and 3.3V compatible. It comes with a variety of options. An IR Sensor that features a built ambient light sensor and a mounting hole, as well as an adjustable sensing range of up to 20cm.
 
 4. **Temperature Sensor:** 
-                     Image Pending 
+                     
+
 The temperature sensor (MLX90614) acts as an infrared non-contact temperature reader that reads the temperature without contacting them. Above Photo shows MLX90614 temperature sensor. Both the Signal ASSP and the IR Sentiment Detector Chip are in the same TO-39(is a type of 'metal can' (also known as 'metal header') package for semiconductor devices.). The thermometer's noise reducer amplifier, with a 17-bit ADC, and powerful DSP efficient unit is used which helps in achieving more correctness. The sensor does have a digital System Management Bus (SMBus) output, with PWN which has been factory calibrated and prepared. A 10-bit PWN is programmed to continuously broadcast the recorded temperature of approximately -19 to 130°C with an outcome resolved up to 0.15°C.
 
 5. **Servo Motor:** 
