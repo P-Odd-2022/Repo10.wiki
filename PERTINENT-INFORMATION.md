@@ -66,6 +66,10 @@ The system can monitor an individual's body temperature and can perform face mas
 
 ## Links 
 
+https://www.sciencedirect.com/science/article/pii/S2666285X21000996#tbl0004
+
+
+
 
 
 
