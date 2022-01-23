@@ -18,12 +18,15 @@ _**Enabled smart doors for monitoring body temperature and face mask detection**
 ### Hardware Requirements 
 
 1. **Raspberry Pi:** 
-                 ![](![Rasberry PI](https://user-images.githubusercontent.com/97141604/150688240-a684e979-5625-441e-a3dc-61eeaad1e15e.jpg))
+                 
+![](![Rasberry PI](https://user-images.githubusercontent.com/97141604/150688240-a684e979-5625-441e-a3dc-61eeaad1e15e.jpg))
      
 The Raspberry Pi is a low-cost tiny computer that connects to a computer monitor or television and operates with a regular keyboard and mouse as shown in Fig 1 [8]. It is a handy little gadget that focuses on teaching people of all ages about scripting languages like Scratch and Python. It can perform all the functions of a desktop computer, such as internet surfing and viewing greater-definition clip, worksheets, and playing games. It has been used in several digital devices, including tweeting birdhouses, music machines, and detectors, as well as weather stations and infrared cameras since it is capable of interacting with the outside environment.
 
 2. **Raspberry Pi Camera:** 
-                     
+                         
+ ![](![Rasberry PI Cam](https://user-images.githubusercontent.com/97141604/150688311-3058c8e6-f388-4f7d-8f79-33dc0077bc4a.jpg))
+
 An 8-megapixel sensor Pi Camera of Raspberry is used in this project. This camera module consists of 1080p30, 720p60, and 640 × 480p90 video support and support resolution of 3270 × 2444 pixels resolution. Fig 2 shows a Raspberry Pi camera module. It has a fixed lens and a Sony IMX219 image sensor that was specifically made for the R Pi as an add-on board. The Pi module is linked to the RPi through one of the board's little ports on the top part, and it also makes use of the specialized CSI gui, which is specifically made for camera connectivity.
 
 3. **IR Sensor:** 
