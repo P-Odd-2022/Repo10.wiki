@@ -3,7 +3,7 @@
 ## Project Name
 _**Enabled smart doors for monitoring body temperature and face mask detection**_
 
-![](![IOT 1](https://user-images.githubusercontent.com/97141604/150688187-b3055586-927a-454e-92b7-d7d1759f6063.jpg))
+![IOT 1](https://user-images.githubusercontent.com/97141604/150688187-b3055586-927a-454e-92b7-d7d1759f6063.jpg))
 
 ## Requirements
 
